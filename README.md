@@ -13,16 +13,7 @@ My personal collection of LaTeX templates.
 A clean single-column essay layout with a right-aligned title block, abstract,
 keywords, unnumbered sections and a BibTeX bibliography (Palatino font).
 
-Files:
-- `essay_2.tex` – the template
-- `sample.bib` – example bibliography
-- `fish.png` – example inline image
-- `essay_2.pdf` – compiled preview
-
-Build:
-```
-pdflatex essay_2 && bibtex essay_2 && pdflatex essay_2 && pdflatex essay_2
-```
+<img src="Previews/Essay-ThinSectioned.png" alt="Front page of the Thin Sectioned essay template" width="500">
 
 ## Attribution
 
